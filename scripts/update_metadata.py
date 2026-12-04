@@ -477,12 +477,12 @@ def collect(
 
 
 def sort_records(records: list[Record]) -> list[Record]:
-    """Order rows newest first, breaking ties by filename.
+    """Order rows newest first, breaking ties by filename, then URL.
 
     Two stable passes. The tie-break is what keeps the rendered table -- and
     therefore the git diff -- stable when several datasets share a timestamp.
     """
-    records.sort(key=lambda record: record.source.filename)
+    records.sort(key=lambda record: (record.source.filename, record.source.url))
     records.sort(key=lambda record: record.last_modified, reverse=True)
     return records
 
