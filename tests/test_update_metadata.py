@@ -345,10 +345,14 @@ def test_repo_readme_is_wired_up(um):
     """Guard against the markers or the dataset links being dropped."""
     readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     assert um.BLOCK_START in readme and um.BLOCK_END in readme
-    filenames = [source.filename for source in um.discover_sources(readme)]
+    sources = um.discover_sources(readme)
+    filenames = [source.filename for source in sources]
     assert "airports.csv" in filenames
     assert "airports.dat" in filenames
-    assert len(filenames) == len(set(filenames)) >= 10
+    # Filenames may repeat across providers (several publish an airports.csv);
+    # what must not repeat is the same file being listed twice.
+    urls = [source.url for source in sources]
+    assert len(urls) == len(set(urls)) >= 10
 
 
 # --------------------------------------------------------------------------- #
