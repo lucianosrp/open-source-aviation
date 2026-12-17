@@ -153,9 +153,9 @@ to reproduce it locally see
 <!-- data-metadata:start -->
 | name                                                                                                                      | last_modified       | row_count |     size |
 |:--------------------------------------------------------------------------------------------------------------------------|:--------------------|----------:|---------:|
-| [airports.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv)                       | 2026-12-16 02:53:15 |    86,551 |  12.2 MB |
+| [airports.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv)                       | 2026-12-17 02:53:13 |    86,581 |  12.2 MB |
+| [runways.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/runways.csv)                         | 2026-12-17 02:53:13 |    49,955 |   3.9 MB |
 | [regions.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/regions.csv)                         | 2026-12-16 02:53:15 |     3,989 | 474.1 KB |
-| [runways.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/runways.csv)                         | 2026-12-15 02:53:13 |    49,955 |   3.9 MB |
 | [airport-comments.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airport-comments.csv)       | 2026-12-14 02:53:16 |    16,466 |   4.5 MB |
 | [airport-frequencies.csv](https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airport-frequencies.csv) | 2026-12-14 02:53:16 |    30,425 |   1.2 MB |
 | [airports.csv](https://raw.githubusercontent.com/whatflieswhere/airport-data/main/airports.csv)                           | 2026-11-26 18:51:46 |     3,095 | 408.7 KB |
