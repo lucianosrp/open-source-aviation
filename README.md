@@ -86,9 +86,10 @@ Wider coverage of airlines and routes than the others, but unmaintained.
 
 ### Airport Ground Access
 
-* [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - CC BY 4.0 [CSV data](https://mubboo.flights/research/airport-city-access-index/data/mubboo-airport-city-access-index-2026.csv) for 60 cities in 39 countries, with public-transport times/fares, taxi figures, field-level sources and a data dictionary. Official material retrieved 26–27 September 2026; scheduled or stated times, not measured journeys or live schedules. Missing values remain explicit.
+* [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - CC BY 4.0 [CSV data]
+* (https://mubboo.flights/research/airport-city-access-index/data/mubboo-airport-city-access-index-2026.csv) for 60 cities in 39 countries, with public-transport times/fares, taxi figures, field-level sources and a data dictionary. Official material retrieved 26–27 September 2026; scheduled or stated times, not measured journeys or live schedules. Missing values remain explicit.
 
-### Weather Data
+* [small-airports.csv](https://raw.githubusercontent.com/kova-media/small-airports/main/small-airports.csv) - Parking prices, terminal food, ticket counter cutoffs, airlines, routes and rental cars at 100 small U.S. airports, checked against each airport's own website in December 2026. CC BY 4.0; JSON also in the [repository](https://github.com/kova-media/small-airports).  ### Weather Data
 
 * [NOAA's METAR](https://tgftp.nws.noaa.gov/data/observations/metar/stations/) - Up-to-date METARs, for a specific station you can add the {ICAO}.TXT at the end of the url (e.g. [EGLL](https://tgftp.nws.noaa.gov/data/observations/metar/stations/EGLL.TXT))
 * [AVWX-Engine](https://github.com/avwx-rest/avwx-engine) - Aviation Weather parsing engine. METAR & TAF
