@@ -132,6 +132,7 @@ aeronautical information (airspaces, routes, procedures).
 
 ## Other Lists
 
+* [awesome-air-traffic-control](https://github.com/arquicanedo/awesome-air-traffic-control) - Air traffic control simulators, radar clients, research platforms, data tools, and training material.
 * [awesome-flying](https://github.com/bauidch/awesome-flying) - A curated list of flying/aviation tools
 
 ## Data Metadata
