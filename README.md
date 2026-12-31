@@ -112,6 +112,7 @@ aeronautical information (airspaces, routes, procedures).
 * [aeronautical_charting](https://github.com/antoniolocandro/aeronautical_charting) - Stylesheets for aeronautical charting
 * [qOLS](https://github.com/FLYGHT7/qOLS) - Qgis extension to create Obstacle Limitation Surfaces
 * [jetway](https://github.com/adamf/jetway) - Open-source airline and GDS reservation messaging gateway
+* [flight-miles-geodesic](https://github.com/victorjones2027/flight-miles-geodesic) - Zero-dependency JS (ESM) and Go library for WGS-84 Vincenty great-circle flight distance, block time, multi-leg detour, and EU261/UK261 bands (MIT; free no-key API at https://flightmilecalculator.com/api/).
 
 ### OSINT
 
