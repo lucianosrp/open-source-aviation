@@ -18,6 +18,7 @@ A curated list of open-source aviation projects, tools and datasets.
   * [Airport Ground Access](#airport-ground-access)
   * [Weather Data](#weather-data)
   * [AIXM](#aixm)
+  * [Aircraft Components](#aircraft-components)
 * [Software](#software)
   * [Tools and Libraries](#tools-and-libraries)
   * [OSINT](#osint)
@@ -101,6 +102,10 @@ aeronautical information (airspaces, routes, procedures).
 #### [delorean-aixm.io](https://delorean-aixm.io/)
 
 * [delorean-aixm](https://github.com/3l-gee/delorean-aixm) - ETL tool to manage AIXM dataset with postgresql
+
+### Aircraft Components
+
+* [NomyParts open data](https://www.nomyparts.com/data/) - CC BY 4.0 catalog of over 700 drone and eVTOL components (motors, batteries, avionics, sensors, datalinks, structures) with specifications in SI units and the source of each value. CSV, JSON and a read-only MCP server.
 
 ## Software
 
