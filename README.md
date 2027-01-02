@@ -36,6 +36,7 @@ how current a file is before downloading it.
 ### ADS-B Data
 
 * [ADS-B Exchange](https://www.adsbexchange.com/) - Community-driven ADS-B network, offers free sample data and freemium Rest APIs
+* [Flyprint Sky](https://github.com/billpwchan/flyprint/tree/main/sky) - Actual takeoff and landing times, aircraft and flown paths of airline flights worldwide since February 2023, indexed daily from adsb.lol's open archive. No key; a Python script looks up one flight without downloading the day.
 
 ### Airport Data
 
