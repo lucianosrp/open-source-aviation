@@ -112,6 +112,7 @@ aeronautical information (airspaces, routes, procedures).
 * [aeronautical_charting](https://github.com/antoniolocandro/aeronautical_charting) - Stylesheets for aeronautical charting
 * [qOLS](https://github.com/FLYGHT7/qOLS) - Qgis extension to create Obstacle Limitation Surfaces
 * [jetway](https://github.com/adamf/jetway) - Open-source airline and GDS reservation messaging gateway
+* [ai-aero-tools](https://github.com/orad86/ai-aero-tools) - Flight planning tools for AI assistants, as an MCP server and a TypeScript library: weather, airway routes, nav logs with forecast winds, fuel, weight and balance, and printable briefings. For planning and study, not operational navigation.
 
 ### OSINT
 
