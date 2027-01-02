@@ -122,6 +122,7 @@ aeronautical information (airspaces, routes, procedures).
 
 * [FlightGear](https://www.flightgear.org/) - Open-source flight simulator
 * [AirTrafficSim](https://github.com/HKUST-OCTAD-LAB/AirTrafficSim) - Web-based air traffic simulation and visualization platform for ATM research.
+* [OAOP](https://github.com/Creator210165/OAOP) - Practice crew rostering and compare disruption recovery options on synthetic airline schedules.
 
 ## Learning
 
